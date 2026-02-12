@@ -1,0 +1,12 @@
+/home/gaurang/AspireSample/AspireSample/AspireSample.ServiceDefaults/bin/Debug/net8.0/AspireSample.ServiceDefaults.deps.json
+/home/gaurang/AspireSample/AspireSample/AspireSample.ServiceDefaults/bin/Debug/net8.0/AspireSample.ServiceDefaults.dll
+/home/gaurang/AspireSample/AspireSample/AspireSample.ServiceDefaults/bin/Debug/net8.0/AspireSample.ServiceDefaults.pdb
+/home/gaurang/AspireSample/AspireSample/AspireSample.ServiceDefaults/obj/Debug/net8.0/AspireSample.ServiceDefaults.csproj.AssemblyReference.cache
+/home/gaurang/AspireSample/AspireSample/AspireSample.ServiceDefaults/obj/Debug/net8.0/AspireSample.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+/home/gaurang/AspireSample/AspireSample/AspireSample.ServiceDefaults/obj/Debug/net8.0/AspireSample.ServiceDefaults.AssemblyInfoInputs.cache
+/home/gaurang/AspireSample/AspireSample/AspireSample.ServiceDefaults/obj/Debug/net8.0/AspireSample.ServiceDefaults.AssemblyInfo.cs
+/home/gaurang/AspireSample/AspireSample/AspireSample.ServiceDefaults/obj/Debug/net8.0/AspireSample.ServiceDefaults.csproj.CoreCompileInputs.cache
+/home/gaurang/AspireSample/AspireSample/AspireSample.ServiceDefaults/obj/Debug/net8.0/AspireSample.ServiceDefaults.dll
+/home/gaurang/AspireSample/AspireSample/AspireSample.ServiceDefaults/obj/Debug/net8.0/refint/AspireSample.ServiceDefaults.dll
+/home/gaurang/AspireSample/AspireSample/AspireSample.ServiceDefaults/obj/Debug/net8.0/AspireSample.ServiceDefaults.pdb
+/home/gaurang/AspireSample/AspireSample/AspireSample.ServiceDefaults/obj/Debug/net8.0/ref/AspireSample.ServiceDefaults.dll

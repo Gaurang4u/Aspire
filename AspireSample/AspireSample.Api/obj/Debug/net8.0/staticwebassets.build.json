@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "5SgDnkiUVYbqVlEHB8Jvx/qEmfZhHod+Ma7YBa90oRQ=",
+  "Source": "AspireSample.Api",
+  "BasePath": "_content/AspireSample.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
